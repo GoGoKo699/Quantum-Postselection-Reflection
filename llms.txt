@@ -1,0 +1,22 @@
+# Quantum Postselection Reflection
+
+> An exact controlled reflection about the range of a full-column-rank projected reversible source. The upper bound is O(r log(r+1)/sigma) expected oracle calls and the worst-case lower bound is Omega(r/sigma).
+
+## Scientific routes
+
+- [Overview and instructions](README.md): principal result and circuit sequence.
+- [Model](science/model.md): P0, Pi, U, the full-column-rank promise, smallest singular value, coherent control, and the retained reference.
+- [Circuit](science/circuit.md): Gram block encodings, alternating program, common signal scalar, and state-restoring retry.
+- [Upper bound](science/upper-bound.md): fixed-point filter, characteristic polynomial, exact restoration and expected cost.
+- [Lower bound](science/lower-bound.md): stopped subchannels, independent source rotations, and the analytic degree bound.
+- [Resources](science/resources.md): source and inverse calls, known circuit overhead, work registers, and ideal gate scope.
+- [Related work](references/RELATED_WORK.md): external and portfolio comparison by task and access model.
+
+## Learning and verification
+
+- [Learning route](learning/README.md): educational anchor and where to start.
+- [Source bridge and worked example](learning/anchor-bridge.md): Gilyén, Su, Low and Wiebe's notation and the rank-two circuit.
+- [30 milestones](learning/milestones.md): shared preparation, proof and interpretation route.
+- [Verification](verification/README.md): standard-library command, checks and what they establish.
+
+The lower bound is worst case, and the upper bound is an expectation that includes all restoration calls. The algorithm uses reversible access to a fixed full-rank source block, exact known predicates and a known input wedge. A successful flag has the same amplitude in both coherent control sectors.
