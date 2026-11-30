@@ -6,14 +6,14 @@ For every rank $`r\geq 1`$ and every $`0<\sigma\leq 1`$, there are full-column-r
 
 Take an orthonormal basis $`g_i,f_{i,0},f_{i,1}`$ for $`i=1,\ldots,r`$. Let $`P_0`$ project onto the span of the $`g_i`$, and let $`\Pi`$ project onto the span of all the $`f_{i,b}`$. The known projectors are fixed throughout the family.
 
-Choose a hidden bit vector $`b=(b_1,\ldots,b_r)`$ and rotation angles $`\boldsymbol\theta=(\theta_1,\ldots,\theta_r)`$. In each plane $`\operatorname{span}\{g_i,f_{i,b_i}\}`$, let $`U_b(\boldsymbol\theta)`$ rotate by angle $`\theta_i`$, so that
+Choose a hidden bit vector $`b=(b_1,\ldots,b_r)`$ and rotation angles $`\boldsymbol\theta=(\theta_1,\ldots,\theta_r)`$. In each plane $`\mathrm{span}\{g_i,f_{i,b_i}\}`$, let $`U_b(\boldsymbol\theta)`$ rotate by angle $`\theta_i`$, so that
 
 ```math
 U_b(\boldsymbol\theta)g_i
 =\cos\theta_i\,g_i+\sin\theta_i\,f_{i,b_i}.
 ```
 
-The unitary fixes the remaining direction $`f_{i,1-b_i}`$ in each triple. The singular values of the projected block on $`\operatorname{ran}P_0`$ are $`|\sin\theta_i|`$. Whenever each is positive, the image is $`S_b=\operatorname{span}\{f_{i,b_i}:1\leq i\leq r\}`$, and the controlled reflection channel $`\mathcal R_b`$ is independent of the angles.
+The unitary fixes the remaining direction $`f_{i,1-b_i}`$ in each triple. The singular values of the projected block on $`\mathrm{ran}\,P_0`$ are $`|\sin\theta_i|`$. Whenever each is positive, the image is $`S_b=\mathrm{span}\{f_{i,b_i}:1\leq i\leq r\}`$, and the controlled reflection channel $`\mathcal R_b`$ is independent of the angles.
 
 Changing bit $`b_i`$ changes the channel. For example, fix the control to one and apply the reflection to $`(g_i+f_{i,b_i})/\sqrt{2}`$. One reflection changes the relative sign and the other preserves it. At $`\theta_i=0`$, the two source unitaries that differ only in $`b_i`$ coincide.
 
@@ -57,7 +57,7 @@ h_{b,q}(\arcsin\sigma)
 \leq \left(\frac{\pi e q\sigma}{r}\right)^r.
 ```
 
-At these angles each singular value equals $`\sigma`$. If $`\mu`$ is the finite expected query count there, Markov's inequality at $`q=\lfloor 2\mu\rfloor`$ gives $`h_{b,q}(\arcsin\sigma)\geq 1/2`$. Hence $`\mu\geq r/(4\pi e\sigma)`$. Infinite expected cost already satisfies the lower bound. The same proof at $`r=1`$ gives $`\Omega(1/\sigma)`$ from one collision.
+At these angles each singular value equals $`\sigma`$. An expected query count of zero would give unit success at a zero-query cutoff, contradicting the bound. If $`\mu>0`$ is the finite expected query count there, Markov's inequality at $`q=\lfloor 2\mu\rfloor`$ gives $`h_{b,q}(\arcsin\sigma)\geq 1/2`$. Hence $`\mu\geq r/(4\pi e\sigma)`$. Infinite expected cost already satisfies the lower bound. The same proof at $`r=1`$ gives $`\Omega(1/\sigma)`$ from one collision.
 
 ## Consequences of the promise
 

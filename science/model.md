@@ -8,11 +8,11 @@ Let $`\mathcal H`$ be a finite-dimensional quantum register, $`P_0`$ a known ran
 
 ```math
 A=\Pi U P_0,\qquad
-S=\operatorname{ran} A,\qquad
-\sigma=\sigma_{\min}\!\left(A|_{\operatorname{ran}P_0}\right)>0.
+S=\mathrm{ran}\,A,\qquad
+\sigma=\sigma_{\min}\!\left(A|_{\mathrm{ran}\,P_0}\right)>0.
 ```
 
-The full-column-rank promise gives $`\dim S=r`$. The circuit knows $`r`$ and the known predicates, and the positive singular floor $`\sigma`$ can be arbitrarily small. It uses source calls $`U`$ and $`U^\dagger`$ and known ideal gates. The known operations include coherent predicates for both projectors, phase gates for the amplification schedule, and a circuit mapping indexed basis states to an orthonormal basis of $`\operatorname{ran}P_0`$. The [resource account](resources.md) charges the latter operations separately.
+The full-column-rank promise gives $`\dim S=r`$. The circuit knows $`r`$ and the known predicates, and the positive singular floor $`\sigma`$ can be arbitrarily small. It uses source calls $`U`$ and $`U^\dagger`$ and known ideal gates. The known operations include coherent predicates for both projectors, phase gates for the amplification schedule, and a circuit mapping indexed basis states to an orthonormal basis of $`\mathrm{ran}\,P_0`$. The [resource account](resources.md) charges the latter operations separately.
 
 The target has the same Hilbert space as the source. For an optional control qubit let
 
@@ -27,7 +27,7 @@ where $`P_S`$ is the orthogonal projector onto $`S`$. The output channel is conj
 
 The processor uses a classical success flag, local measurements and fresh work registers. It halts with probability one for every promised source. Each terminating branch implements the exact channel, and branches that end a trial without success return the original control and target, including their reference correlations. The flag sequence carries no information about that input. The query cost is the expected number of calls to $`U`$ or $`U^\dagger`$ over those flags. In particular it includes all insufficient scale guesses, inverses, and intermediate attempts needed to restore the data.
 
-The [construction](circuit.md) uses no controlled source call. The [lower bound](lower-bound.md) allows controlled forward and inverse calls and adaptive measurements. An instance can be easy when $`S`$ is already known. For example, if $`\operatorname{rank}\Pi=r`$, then $`S=\operatorname{ran}\Pi`$ and a known reflection suffices. The lower bound is worst case over full-column-rank instances in the stated dimensions.
+The [construction](circuit.md) uses no controlled source call. The [lower bound](lower-bound.md) allows controlled forward and inverse calls and adaptive measurements. An instance can be easy when $`S`$ is already known. For example, if $`\mathrm{rank}\,\Pi=r`$, then $`S=\mathrm{ran}\,\Pi`$ and a known reflection suffices. The lower bound is worst case over full-column-rank instances in the stated dimensions.
 
 When $`\Pi=I`$, conjugating the known $`P_0`$ reflection by $`U`$ gives the answer directly. Rank loss of the original projected source lies outside the full-column-rank promise. Rank loss in an intermediate filter is allowed and causes that scale to report zero success amplitude.
 

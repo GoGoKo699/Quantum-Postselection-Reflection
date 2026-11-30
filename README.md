@@ -2,7 +2,7 @@
 
 How can a reversible source and an acceptance test give a phase reflection about the entire accepted subspace? The circuit in this repository applies that reflection to independent quantum data, including input entangled with a reference.
 
-Let $`U`$ be the reversible source, $`P_0`$ a known rank-$`r`$ input projector, and $`\Pi`$ a known acceptance projector. Suppose $`\Pi U P_0`$ has full column rank on the input subspace. Write $`S=\operatorname{ran}(\Pi U P_0)`$ and let $`\sigma>0`$ be its smallest singular value on that subspace. The desired reflection is $`R_S=I-2P_S`$, where $`P_S`$ projects orthogonally onto $`S`$. The circuit also supplies the controlled reflection. The algorithm receives $`r`$ and the known predicates and can operate for unknown $`\sigma`$.
+Let $`U`$ be the reversible source, $`P_0`$ a known rank-$`r`$ input projector, and $`\Pi`$ a known acceptance projector. Suppose $`\Pi U P_0`$ has full column rank on the input subspace. Write $`S=\mathrm{ran}(\Pi U P_0)`$ and let $`\sigma>0`$ be its smallest singular value on that subspace. The desired reflection is $`R_S=I-2P_S`$, where $`P_S`$ projects orthogonally onto $`S`$. The circuit also supplies the controlled reflection. The algorithm receives $`r`$ and the known predicates and can operate for unknown $`\sigma`$.
 
 ## Query bounds
 

@@ -20,14 +20,14 @@ Keep two program registers, initialized in the antisymmetric state of a known in
 
 The coherent signal block on register $`j`$ and the target is $`Y_j-X`$. The first order gives the target block $`(aI-X)(bI-X)`$. Exchanging the order produces the same block, so the two program terms recombine into the original antisymmetric state. The known program preparation can then be undone. The circuit implements this contraction without estimating $`a`$ or $`b`$. See the [characteristic-polynomial circuit](../science/circuit.md).
 
-In an output eigenbasis where $`X=\operatorname{diag}(a,b,0)`$, the arithmetic is explicit.
+In an output eigenbasis where $`X=\mathrm{diag}(a,b,0)`$, the arithmetic is explicit.
 
 ```math
 p(x)=(a-x)(b-x),
-\qquad p(X)=\operatorname{diag}(0,0,ab).
+\qquad p(X)=\mathrm{diag}(0,0,ab).
 ```
 
-For positive $`a,b`$, the first two target directions span $`S=\operatorname{ran}(A)`$. Thus $`p(X)=ab(I-P_S)`$. Replacing $`X`$ by zero in the signal block produces the matched scalar $`abI`$. If a threshold choice produces a zero weight, both compressed blocks vanish and that trial cannot accept.
+For positive $`a,b`$, the first two target directions span $`S=\mathrm{ran}(A)`$. Thus $`p(X)=ab(I-P_S)`$. Replacing $`X`$ by zero in the signal block produces the matched scalar $`abI`$. If a threshold choice produces a zero weight, both compressed blocks vanish and that trial cannot accept.
 
 Four equally weighted circuit arms have compressed actions $`-abI,p(X),p(X),0`$. For an active control, the combined block is $`ab(I-2P_S)/4`$. For an inactive control, the two polynomial arms also use $`X=0`$, so the combined block is $`abI/4`$. The circuit uses the same scalar $`ab/4`$ on both control sectors.
 

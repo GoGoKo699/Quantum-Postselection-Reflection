@@ -28,7 +28,7 @@ For any ordered orthonormal input basis $`e_1,\ldots,e_r`$, prepare the normaliz
 
 ```math
 |\omega_0\rangle=\frac{1}{\sqrt{r!}}\sum_{\pi\in S_r}
-\operatorname{sgn}(\pi)\,|e_{\pi(1)}\rangle\otimes\cdots\otimes|e_{\pi(r)}\rangle .
+\mathrm{sgn}(\pi)\,|e_{\pi(1)}\rangle\otimes\cdots\otimes|e_{\pi(r)}\rangle .
 ```
 
 One way to prepare it is to generate a uniform superposition of permutation codes, map each code to the permutation and its sign, and erase the code by reconstructing it from the ordered basis labels. Apply the known basis map on each program register. Run the inverse circuit at the end.
